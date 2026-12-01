@@ -21,6 +21,7 @@ Let's make a difference together!
 [Advent of Code 2023 Python](https://github.com/nxtperfect/advent_of_code_2023)<br>
 [Advent of Code 2024 Java](https://github.com/nxtperfect/advent_2024)<br>
 [Advent of Code 2025 Python](https://github.com/nxtperfect/advent_2025)<br>
+[Advent of Code 2026 Python](https://github.com/nxtperfect/advent_2026)<br>
 
 <p></p>
 
