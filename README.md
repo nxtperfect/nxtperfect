@@ -14,8 +14,8 @@ Let's make a difference together!
 <div align="center">
   
 ## Statistics
-![GitHub Trends SVG](https://api.githubtrends.io/user/svg/nxtperfect/langs?time_range=one_year&include_private=True&loc_metric=changed&theme=dark)<br>
-![GitHub Trends SVG](https://api.githubtrends.io/user/svg/nxtperfect/repos?time_range=one_year&group=other&loc_metric=changed&theme=dark)<br>
+![Nxtperfet's GitHub stats](https://github-stats-extended.vercel.app/api?username=nxtperfect)<br>
+![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=nxtperfect&langs_count=3&theme=light_github)<br>
 
 ## Other Profiles
 [Advent of Code 2023 Python](https://github.com/nxtperfect/advent_of_code_2023)<br>
