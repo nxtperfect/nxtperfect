@@ -9,8 +9,8 @@ Let's make a difference together!
 - 🌱 currently learning web development
 - 🤔 interested in machine learning, backend
 - 🥅 2026 Goals:
-  - [ ] 0/3 Create 3 Python Projects
-  - [ ] 78/100 Solve 100 leetcode problems
+  - [ ] 1/3 Create 3 Projects
+  - [ ] 80/100 Solve 100 leetcode problems
 <div align="center">
   
 ## Statistics
