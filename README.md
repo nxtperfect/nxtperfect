@@ -10,7 +10,7 @@ Let's make a difference together!
 - 🤔 interested in machine learning, backend
 - 🥅 2026 Goals:
   - [ ] 1/3 Create 3 Projects
-  - [ ] 80/100 Solve 100 leetcode problems
+  - [ ] 82/100 Solve 100 leetcode problems
 <div align="center">
   
 ## Statistics
